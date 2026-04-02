@@ -1,0 +1,10 @@
+{
+  "tracked_symbols": [
+    {"symbol": "BTCUSDT", "name": "Bitcoin", "priority": "high"},
+    {"symbol": "ETHUSDT", "name": "Ethereum", "priority": "high"},
+    {"symbol": "SOLUSDT", "name": "Solana", "priority": "medium"},
+    {"symbol": "XRPUSDT", "name": "XRP", "priority": "medium"}
+  ],
+  "default_interval": "1m",
+  "default_lookback_days": 90
+}

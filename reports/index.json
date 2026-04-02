@@ -1,0 +1,15 @@
+{
+  "reports": [
+    {
+      "id": "volatility_btc_eth_20260313",
+      "title": "Phan Tich Bien Dong Gia BTC va ETH",
+      "path": "reports/analysis/volatility_btc_eth_2026-03-13.md",
+      "type": "analysis",
+      "created_at": "2026-03-13T16:25:00+07:00",
+      "datasets_used": ["BTCUSDT_1m_30d", "ETHUSDT_1m_30d", "BTCUSDT_volatility_30d", "ETHUSDT_volatility_30d"],
+      "scripts_used": ["collectors/binance_klines_collector.py", "analysis/volatility_analysis.py"],
+      "tags": ["volatility", "btc", "eth", "alerts"],
+      "summary": "Phan tich bien dong gia BTC va ETH trong 30 ngay, xac dinh 890 su kien bien dong manh voi ETH bien dong manh hon BTC 25%"
+    }
+  ]
+}

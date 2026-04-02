@@ -1,0 +1,37 @@
+{
+  "scripts": [
+    {
+      "name": "binance_klines_collector",
+      "path": "collectors/binance_klines_collector.py",
+      "description": "Thu thap du lieu klines OHLCV tu Binance API",
+      "category": "collectors",
+      "inputs": {
+        "symbols": "Danh sach symbols (vd: BTCUSDT ETHUSDT)",
+        "interval": "Khung thoi gian (1m, 5m, 15m, 1h, 4h, 1d)",
+        "days": "So ngay du lieu can lay",
+        "output_dir": "Thu muc luu file CSV"
+      },
+      "outputs": ["{SYMBOL}_{interval}_{days}d.csv"],
+      "tags": ["binance", "klines", "ohlcv", "collector"]
+    },
+    {
+      "name": "volatility_analysis",
+      "path": "analysis/volatility_analysis.py",
+      "description": "Phan tich bien dong gia (volatility) va xac dinh cac khoang thoi gian bien dong manh",
+      "category": "analysis",
+      "inputs": {
+        "input_file": "Path to input klines CSV",
+        "symbol": "Ten symbol (BTCUSDT, ETHUSDT, ...)",
+        "output_dir": "Thu muc luu ket qua",
+        "window": "Kich thuoc cua so tinh volatility (phut, mac dinh: 60)",
+        "threshold": "Nguong % de danh dau bien dong manh (mac dinh: 2.5%)"
+      },
+      "outputs": [
+        "{symbol}_volatility.csv",
+        "{symbol}_high_volatility_alerts.csv",
+        "{symbol}_volatility_chart.png"
+      ],
+      "tags": ["volatility", "analysis", "alerts", "btc", "eth"]
+    }
+  ]
+}

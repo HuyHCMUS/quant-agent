@@ -1,0 +1,34 @@
+{
+  "presets": {
+    "flip_standard_15m": {
+      "name": "Standard Flip Analysis (15m windows)",
+      "description": "Flip count analysis using 15-minute windows on 1m klines",
+      "scripts": ["analysis/flip_analysis.py"],
+      "data_requirements": {
+        "type": "klines",
+        "interval": "1m",
+        "source": "binance"
+      },
+      "params": {
+        "window_size": "15m"
+      },
+      "report_template": "standard_report.md",
+      "tags": ["flip", "15m", "standard"]
+    },
+    "flip_standard_1h": {
+      "name": "Standard Flip Analysis (1h windows)",
+      "description": "Flip count analysis using 1-hour windows on 1m klines",
+      "scripts": ["analysis/flip_analysis.py"],
+      "data_requirements": {
+        "type": "klines",
+        "interval": "1m",
+        "source": "binance"
+      },
+      "params": {
+        "window_size": "1h"
+      },
+      "report_template": "standard_report.md",
+      "tags": ["flip", "1h", "standard"]
+    }
+  }
+}
